@@ -58,9 +58,14 @@ def text_of(message) -> str:
 # tool output, because models can invent balances or do arithmetic wrongly.
 # ---------------------------------------------------------------------------
 CLASSIFIER_PROMPT = """You are a filter for a bank's chatbot.
-Look at the conversation. Reply with ONE word only:
-BANKING  - if the user asks about their balance, transactions, loans or EMI
-OFF_TOPIC - for anything else (jokes, politics, coding, etc.)"""
+Decide whether the user's LATEST message belongs in a banking conversation,
+using the earlier messages for context.
+Reply BANKING if it is about balance, transactions, loans or EMI, OR if it is a
+reply to the assistant's previous banking question (for example giving an interest
+rate, amount or tenure, or saying 'yes' or 'and the last one?').
+Reply OFF_TOPIC only if it is clearly unrelated (jokes, politics, coding, chit-chat).
+When unsure, reply BANKING.
+Reply with ONE word only."""
 
 AGENT_PROMPT = """You are a helpful banking assistant for an Indian bank.
 Rules:
