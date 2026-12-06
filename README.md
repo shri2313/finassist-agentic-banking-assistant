@@ -33,6 +33,7 @@ Bot: Hi Shri! Your current account balance is ₹85,250.75.
 You: Tell me a joke
 Bot: Sorry, I can only help with banking questions like balance, transactions and EMI.
 ```
+<img width="1082" height="388" alt="image" src="https://github.com/user-attachments/assets/94f27ee4-8710-41be-85fe-c39e4b5d5450" />
 
 ## Limitations and next steps
 Uses mock data with no real authentication, and memory is lost on restart. Planned: PostgreSQL storage, a RAG node for policy FAQs, and a fraud-check agent.
